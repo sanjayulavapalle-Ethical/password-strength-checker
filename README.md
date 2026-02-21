@@ -1,30 +1,52 @@
-# 🔐 Password Strength Checker
+<h1 align="center">🔐 Password Strength Checker</h1>
 
-A simple cybersecurity project that checks whether a password is Weak, Medium, or Strong using Python & Streamlit.
+<p align="center">
+A Cybersecurity mini-tool that analyzes password security and classifies it as <b>Weak, Medium, or Strong</b> in real time.
+</p>
 
-# 🚀 Features
-- Detects password length
-- Checks uppercase & lowercase letters
-- Detects numbers
-- Detects special characters
-- Gives real-time strength result
+---
 
-# 🛠️ Tech Used
+## 🚀 Features
+✔ Checks password length  
+✔ Detects uppercase & lowercase letters  
+✔ Detects numbers  
+✔ Detects special characters  
+
+---
+
+## 🛠 Tech Stack
 - Python
 - Streamlit
-- Regular Expressions
+- Regex (Regular Expressions)
 
-# ▶️ How to Run
+---
 
-1. Install dependencies
+## 📂 Project Structure
+password-strength-checker/
+│── app.py
+│── password_checker.py
+│── requirements.txt
+│── README.md
+
+---
+
+## ▶️ Run Locally
+
+Install requirements:
 pip install -r requirements.txt
 
-2. Run the app
+Run application:
 streamlit run app.py
 
-# 📌 Purpose
-This project helps users understand how secure their password is and encourages strong password practices.
+---
 
-----
+## 🎯 What I Learned
+• Password security rules  
+• Pattern matching using Regex  
+• Building UI using Streamlit  
 
-👨‍💻 Developed by: Sanjay (Cybersecurity Student)
+---
+
+## 👨‍💻 Author
+Sanjay U  
+Cybersecurity Student
